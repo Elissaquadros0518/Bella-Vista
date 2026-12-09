@@ -1,0 +1,73 @@
+/* Universal selector: Applies styling to every HTML element */
+*{
+    margin: 0;              /* Removes default outer spacing */
+    padding: 0;             /* Removes default inner spacing */
+    box-sizing: border-box; /* Includes padding and border in element's total width and height */
+}
+
+/* Body: Styles the entire webpage */
+body{
+    font-family: 'arial', sans-serif; /* Sets the font style */
+    color: #333;                      /* Sets the default text color to dark grey */
+    line-height: 1.6;                 /* Adds vertical spacing between lines of text */
+}
+
+/* Container: Controls the content width and alignment */
+.container{
+    max-width: 1200px; /* Sets the maximum width of the container */
+    margin: 0 auto;    /* Centers the container horizontally */
+    padding: 0 20px;   /* Adds 20px spacing on the left and right */
+}
+
+/* Header: Styles the top navigation section */
+.header{
+    background: #2c3e50; /* Sets the header background color */
+    color: white;        /* Makes the text white */
+    padding: 1rem 0;     /* Adds spacing above and below the content */
+    position: fixed;     /* Keeps the header fixed while scrolling */
+    top: 0;              /* Positions the header at the top */
+    left: 0;             /* Aligns the header to the left */
+    width: 100%;         /* Makes the header occupy the full screen width */
+    z-index: 1000;       /* Keeps the header above other page elements */
+}
+
+/* Navbar: Arranges logo and navigation links */
+.navbar{
+    display: flex;                /* Places child elements in a flex layout */
+    justify-content: space-between; /* Pushes logo and links to opposite sides */
+    align-items: center;          /* Vertically aligns items in the center */
+}
+
+/* Logo heading */
+.logo h1{
+    font-size: 2rem;   /* Sets heading size to 2rem */
+    font-weight: bold; /* Makes the heading bold */
+    margin-bottom: 0.2rem; /* Adds a small gap below the heading */
+}
+
+/* Logo tagline */
+.logo tagline{
+    font-size: 0.9rem; /* Sets the tagline font size */
+    opacity: 0.8;      /* Makes the tagline slightly transparent */
+}
+
+/* Navigation links container */
+.nav-links{
+    list-style: none; /* Removes default bullet points */
+    display: flex;    /* Arranges navigation items horizontally */
+    gap: 2rem;        /* Adds 2rem spacing between navigation items */
+}
+
+/* Individual navigation links */
+.nav-links a{
+    color: white;                    /* Makes link text white */
+    text-decoration: none;           /* Removes the default underline */
+    padding: 0.5rem 1rem;             /* Adds space inside each link */
+    border-radius: 5px;               /* Rounds the corners of the link background */
+    transition: background-color 0.3s ease; /* Smoothly animates background color changes */
+}
+
+/* Hover effect: Activates when the mouse moves over a link */
+.nav-links a:hover{
+    background-color: rgba(255, 255, 255, 0.1); /* Adds a slightly transparent white background */
+}
